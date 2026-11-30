@@ -52,4 +52,5 @@ members = [
     "12_rag/chapter02",
     "12_rag/chapter03",
     "12_rag/chapter05",
+    "13_workflow-orchestration",
 ]
