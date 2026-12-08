@@ -9,3 +9,6 @@ node_modules/
 
 # AI 대화 기록 (SpecStory)
 .specstory/
+
+# Langfuse (외부 clone 저장소, 로컬 실행용)
+langfuse/
