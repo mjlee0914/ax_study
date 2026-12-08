@@ -1,0 +1,32 @@
+[project]
+name = "13-workflow-orchestration"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Myungji Lee", email = "myungjilee0914@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "deepagents>=0.7.43",
+    "fastmcp>=4.2.6",
+    "grandalf>=0.8",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.0",
+    "langchain-core>=1.8.0",
+    "langchain-openai>=1.7.4",
+    "langfuse>=5.3.0",
+    "langgraph>=1.2.20",
+    "pydantic>=2.14.1",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+13-workflow-orchestration = "_13_workflow_orchestration:main"
+
+[tool.uv.build-backend]
+module-name = "_13_workflow_orchestration"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
